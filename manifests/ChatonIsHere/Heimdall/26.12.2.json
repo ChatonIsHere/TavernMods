@@ -1,0 +1,46 @@
+{
+  "manifest_version": 2,
+  "id": "ChatonIsHere.Heimdall",
+  "name": "Heimdall",
+  "version": "26.12.2",
+  "author": "ChatonIsHere",
+  "description": "A voice assistant for A Township Tale server admins: say \"Heimdall\" and what you want, and it does it and answers out loud.",
+  "icons": [
+    {
+      "size": 128,
+      "url": "https://raw.githubusercontent.com/ChatonIsHere/Heimdall/50bf52744e430fd5f64a86f804a46f480d313195/assets/badge-128.png"
+    },
+    {
+      "size": 256,
+      "url": "https://raw.githubusercontent.com/ChatonIsHere/Heimdall/50bf52744e430fd5f64a86f804a46f480d313195/assets/badge-256.png"
+    },
+    {
+      "size": 512,
+      "url": "https://raw.githubusercontent.com/ChatonIsHere/Heimdall/50bf52744e430fd5f64a86f804a46f480d313195/assets/badge-512.png"
+    }
+  ],
+  "parity_required": true,
+  "dependencies": {
+    "ChatonIsHere.Runeworks": "26.12.1"
+  },
+  "artifacts": [
+    {
+      "targets": [
+        "client_windows"
+      ],
+      "download_url": "https://github.com/ChatonIsHere/Heimdall/releases/download/v26.12.2/Heimdall.Client.dll",
+      "sha256": "6222a7034d877ba50c1e8790fc09a9b4dd3516ed5edf56f71c6de25478daef6c",
+      "package": "dll",
+      "library_dependencies": []
+    },
+    {
+      "targets": [
+        "server"
+      ],
+      "download_url": "https://github.com/ChatonIsHere/Heimdall/releases/download/v26.12.2/Heimdall.Server.dll",
+      "sha256": "bb69a94ba0451ef2dcec69318f280acc28b8a2cc8abb8a86d0be52857ef05659",
+      "package": "dll",
+      "library_dependencies": []
+    }
+  ]
+}

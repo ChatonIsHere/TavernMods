@@ -2,9 +2,10 @@
   "manifest_version": 2,
   "id": "CG-Nik.CustomDistributionAPI",
   "name": "CustomDistributionAPI",
-  "version": "3.0.0",
+  "version": "4.0.0",
   "author": "CG-Nik",
   "description": "An API mod for A Township Tale that helps with creating custom Distributions (and adding to Distributions).",
+  "changelog": "- Added systems for adding and modifying LootTables",
   "parity_required": false,
   "dependencies": {},
   "artifacts": [
@@ -13,8 +14,8 @@
         "client_windows",
         "server"
       ],
-      "download_url": "https://github.com/CG-Nik/CustomDistributionAPI/releases/download/v3/CustomDistributionAPI.dll",
-      "sha256": "29cfc8afb342a4af883e542ac332f8bb07c557e35202bcdcb13ce935a28d9470",
+      "download_url": "https://github.com/CG-Nik/CustomDistributionAPI/releases/download/v4/CustomDistributionAPI.dll",
+      "sha256": "9db10a279474907124f298e68bff4001767af95819d71ab50f224223913a703e",
       "package": "dll",
       "library_dependencies": []
     }

@@ -1,0 +1,23 @@
+{
+  "manifest_version": 2,
+  "id": "CG-Nik.CustomRecipesAPI",
+  "name": "CustomRecipesAPI",
+  "version": "14.0.0",
+  "author": "CG-Nik",
+  "description": "An API mod for A Township Tale that lets other mods add custom moulds and smelting recipes.",
+  "changelog": "- SetUpMould now automatically calls AddItemsToFilters()",
+  "parity_required": true,
+  "dependencies": {},
+  "artifacts": [
+    {
+      "targets": [
+        "client_windows",
+        "server"
+      ],
+      "download_url": "https://github.com/CG-Nik/CustomRecipesAPI/releases/download/v14/CustomRecipesAPI.dll",
+      "sha256": "a213cadb2a54df710976f068b37fbff203d47ca03b4ee201cdd804827acb163d",
+      "package": "dll",
+      "library_dependencies": []
+    }
+  ]
+}

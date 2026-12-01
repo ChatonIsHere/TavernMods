@@ -1,0 +1,36 @@
+{
+  "manifest_version": 2,
+  "id": "ChatonIsHere.Grippy",
+  "name": "Grippy",
+  "version": "26.12.1",
+  "author": "ChatonIsHere",
+  "description": "Sliding grip for A Township Tale: hold a button and what you hold slides along its handle (client-only MelonLoader mod)",
+  "icons": [
+    {
+      "size": 128,
+      "url": "https://raw.githubusercontent.com/ChatonIsHere/Grippy/dde9dc46f1dd611d0b715032c1f8a6256ecf286a/assets/badge-128.png"
+    },
+    {
+      "size": 256,
+      "url": "https://raw.githubusercontent.com/ChatonIsHere/Grippy/dde9dc46f1dd611d0b715032c1f8a6256ecf286a/assets/badge-256.png"
+    },
+    {
+      "size": 512,
+      "url": "https://raw.githubusercontent.com/ChatonIsHere/Grippy/dde9dc46f1dd611d0b715032c1f8a6256ecf286a/assets/badge-512.png"
+    }
+  ],
+  "parity_required": true,
+  "dependencies": {},
+  "artifacts": [
+    {
+      "targets": [
+        "client_windows",
+        "server"
+      ],
+      "download_url": "https://github.com/ChatonIsHere/Grippy/releases/download/v26.12.1/Grippy.dll",
+      "sha256": "88e1ef7e456438ad959c91ff4f0e8a315c5bf8af6088b6cda43e6d9a2dfe0ecc",
+      "package": "dll",
+      "library_dependencies": []
+    }
+  ]
+}

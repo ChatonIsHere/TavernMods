@@ -1,0 +1,23 @@
+{
+  "manifest_version": 2,
+  "id": "CG-Nik.CustomSkillsAPI",
+  "name": "CustomSkillsAPI",
+  "version": "5.0.0",
+  "author": "CG-Nik",
+  "description": "An API mod for A Township Tale that allows mods to add custom skills.",
+  "changelog": "CHANGES\n- Added methods: FixProfessionSkillInspectorValues, AddProfessionSkill, and AddProgressionSlot\n\nMOD DEVELOPER NEEDED CHANGES\n- Technically none, but I suggest using these new methods",
+  "parity_required": true,
+  "dependencies": {},
+  "artifacts": [
+    {
+      "targets": [
+        "client_windows",
+        "server"
+      ],
+      "download_url": "https://github.com/CG-Nik/CustomSkillsAPI/releases/download/v5/CustomSkillsAPI.dll",
+      "sha256": "1204d7a558595f661d9c19395b8e292b967d804278d43d9ce1ef834c048cf4cd",
+      "package": "dll",
+      "library_dependencies": []
+    }
+  ]
+}
