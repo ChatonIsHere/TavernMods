@@ -1,0 +1,44 @@
+{
+  "manifest_version": 2,
+  "id": "ChatonIsHere.Runeworks",
+  "name": "Runeworks",
+  "version": "26.12.1",
+  "author": "ChatonIsHere",
+  "description": "Effects for A Township Tale mods: rune circles, the Bifrost, lightning, bursts and burn marks (MelonLoader)",
+  "icons": [
+    {
+      "size": 128,
+      "url": "https://raw.githubusercontent.com/ChatonIsHere/Runeworks/fc1d7b3b5157d50e456d7e0c2cbea8f033c5fb95/assets/badge-128.png"
+    },
+    {
+      "size": 256,
+      "url": "https://raw.githubusercontent.com/ChatonIsHere/Runeworks/fc1d7b3b5157d50e456d7e0c2cbea8f033c5fb95/assets/badge-256.png"
+    },
+    {
+      "size": 512,
+      "url": "https://raw.githubusercontent.com/ChatonIsHere/Runeworks/fc1d7b3b5157d50e456d7e0c2cbea8f033c5fb95/assets/badge-512.png"
+    }
+  ],
+  "parity_required": true,
+  "dependencies": {},
+  "artifacts": [
+    {
+      "targets": [
+        "client_windows"
+      ],
+      "download_url": "https://github.com/ChatonIsHere/Runeworks/releases/download/v26.12.1/Runeworks.Client.dll",
+      "sha256": "f1b8701c78c4dfaecbe7e3d8387a8b85abc3e7f186b14ab8a7b6fc14d0157a57",
+      "package": "dll",
+      "library_dependencies": []
+    },
+    {
+      "targets": [
+        "server"
+      ],
+      "download_url": "https://github.com/ChatonIsHere/Runeworks/releases/download/v26.12.1/Runeworks.Server.dll",
+      "sha256": "2943e3b795fc9c977e775d05004a84a86836211d25349984e78eb814b4a3e3f1",
+      "package": "dll",
+      "library_dependencies": []
+    }
+  ]
+}

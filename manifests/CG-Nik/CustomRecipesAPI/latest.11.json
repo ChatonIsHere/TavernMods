@@ -1,0 +1,23 @@
+{
+  "manifest_version": 2,
+  "id": "CG-Nik.CustomRecipesAPI",
+  "name": "CustomRecipesAPI",
+  "version": "11.0.0",
+  "author": "CG-Nik",
+  "description": "An API mod for A Township Tale that lets other mods add custom moulds and smelting recipes.",
+  "changelog": "- Added CreateItemSet, a method that creates new ItemSets\n- Added AddToItemSet, a method that adds an Item to an ItemSet\n- Added an itemSet param to SetUpMould, which will set the allowedMaterials field of the SetUpMould to the given ItemSet, if not left as null\n- Added CreateIngot, a method that creates new Ingots (the ItemComponent extension, not the Item or NetworkPrefab itself)\n- Removed AddMouldItemComponent, replaced it with AddItemComponent and CreateMouldItemComponent\n- Added AddItemComponent, a method that adds an ItemComponent to an Item\n- Added CreateMouldItemComponent, a method that just creates a new MouldItemComponent\n- Changed the way SetUpMould adds a MouldItemComponent to use the new versions of those methods",
+  "parity_required": true,
+  "dependencies": {},
+  "artifacts": [
+    {
+      "targets": [
+        "client_windows",
+        "server"
+      ],
+      "download_url": "https://github.com/CG-Nik/CustomRecipesAPI/releases/download/v11/CustomRecipesAPI.dll",
+      "sha256": "d2662696221184c1d724a10154d4d7b48f88bb03b6db8d24690ad6946385d0c5",
+      "package": "dll",
+      "library_dependencies": []
+    }
+  ]
+}

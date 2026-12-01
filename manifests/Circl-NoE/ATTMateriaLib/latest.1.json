@@ -2,9 +2,10 @@
   "manifest_version": 2,
   "id": "Circl-NoE.ATTMateriaLib",
   "name": "MateriaLib",
-  "version": "1.4.0",
+  "version": "1.5.1",
   "author": "Circl-NoE",
   "description": "Library mod to allow easy creation of physical materials for ATT",
+  "changelog": "tiny patch, set priority to -90",
   "parity_required": true,
   "dependencies": {},
   "artifacts": [
@@ -13,8 +14,8 @@
         "client_windows",
         "server"
       ],
-      "download_url": "https://github.com/Circl-NoE/ATTMateriaLib/releases/download/v1.4.0/MateriaLib.dll",
-      "sha256": "eda423fc68f711218f855b196a7a34489d447c3f7386dc34c52208a87f366ce3",
+      "download_url": "https://github.com/Circl-NoE/ATTMateriaLib/releases/download/v1.5.1/MateriaLib.dll",
+      "sha256": "e3c673f439d395666f323222a84cdd67c0acb804fb702a363f4bc8eab24260e9",
       "package": "dll",
       "library_dependencies": []
     }

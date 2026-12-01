@@ -1,0 +1,22 @@
+{
+  "manifest_version": 2,
+  "id": "Cheeto35.CheetosOreSpawnFix",
+  "name": "CheetosOreSpawnFix",
+  "version": "1.1.5",
+  "author": "Cheeto35",
+  "description": "Stops mines and the quarry going bad: keeps each level's ore mix, frees boulders sunk in the rock, moves unreachable nodes and makes mined crystals respawn. Server only.",
+  "changelog": "## Random respawn timer\n\n`respawn_minutes` now takes a range:\n\n```\nrespawn_minutes = 10-60\n```\n\nEach level waits a random time in that range before every respawn, so ore and crystals don't come back on a fixed beat. A single number still gives a fixed timer, and `10` is still the game's own timer, which the mod leaves alone.\n\n## Choose how much comes back each time\n\nNew setting `respawn_amount` sets how many nodes each level gets back per respawn:\n\n```\nrespawn_amount = 3      # exactly 3 each time\nrespawn_amount = 2-5    # a random number from 2 to 5 each time\n```\n\n- The default `0` keeps the game's own amount: up to 7 while a level is mostly empty, fewer as it fills up.\n- Ore and crystals count separately, so `3` means 3 ore nodes and 3 crystals on each respawn.\n- A level never goes over its own limit.\n\nBoth settings take effect with `orefix reload`, with no restart needed. The server log's ready line and `orefix reload` show what's in use, for example `respawn every 10-60 min, 3 nodes each time`.\n\nWhen a level loads after nobody's been there for a while, the game catches up on the respawns it missed. With a range, the catch-up uses the middle of the range.\n\n## Updating\n\n1. Stop the server.\n2. Replace `CheetosOreSpawnFix.dll` in the `Mods` folder with the one attached here.\n3. Start the server. You should see `[CheetosOreSpawnFix] 1.1.5 ready` in the log.\n\nYour config file is kept. With neither setting in it, the server respawns exactly like the normal game.",
+  "parity_required": false,
+  "dependencies": {},
+  "artifacts": [
+    {
+      "targets": [
+        "server"
+      ],
+      "download_url": "https://github.com/Cheeto35/CheetosOreSpawnFix/releases/download/v1.1.5/CheetosOreSpawnFix.dll",
+      "sha256": "6c570660bf12d401ab8fe2277d1dd8fd8793c8e32160288dcea5463c9afafaa9",
+      "package": "dll",
+      "library_dependencies": []
+    }
+  ]
+}

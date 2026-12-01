@@ -29,6 +29,20 @@
         "versions": [
           "3.0.0"
         ]
+      },
+      "4": {
+        "name": "CustomDistributionAPI",
+        "author": "CG-Nik",
+        "description": "An API mod for A Township Tale that helps with creating custom Distributions (and adding to Distributions).",
+        "parity_required": false,
+        "targets": [
+          "client_windows",
+          "server"
+        ],
+        "changelog": "- Added systems for adding and modifying LootTables",
+        "versions": [
+          "4.0.0"
+        ]
       }
     },
     "CG-Nik.CustomRecipesAPI": {
@@ -43,6 +57,50 @@
         ],
         "versions": [
           "8.0.0"
+        ]
+      },
+      "11": {
+        "name": "CustomRecipesAPI",
+        "author": "CG-Nik",
+        "description": "An API mod for A Township Tale that lets other mods add custom moulds and smelting recipes.",
+        "parity_required": true,
+        "targets": [
+          "client_windows",
+          "server"
+        ],
+        "changelog": "- Added CreateItemSet, a method that creates new ItemSets\n- Added AddToItemSet, a method that adds an Item to an ItemSet\n- Added an itemSet param to SetUpMould, which will set the allowedMaterials field of the SetUpMould to the given ItemSet, if not left as null\n- Added CreateIngot, a method that creates new Ingots (the ItemComponent extension, not the Item or NetworkPrefab itself)\n- Removed AddMouldItemComponent, replaced it with AddItemComponent and CreateMouldItemComponent\n- Added AddItemComponent, a method that adds an ItemComponent to an Item\n- Added CreateMouldItemComponent, a method that just creates a new MouldItemComponent\n- Changed the way SetUpMould adds a MouldItemComponent to use the new versions of those methods",
+        "versions": [
+          "11.0.0"
+        ]
+      },
+      "14": {
+        "name": "CustomRecipesAPI",
+        "author": "CG-Nik",
+        "description": "An API mod for A Township Tale that lets other mods add custom moulds and smelting recipes.",
+        "parity_required": true,
+        "targets": [
+          "client_windows",
+          "server"
+        ],
+        "changelog": "- SetUpMould now automatically calls AddItemsToFilters()",
+        "versions": [
+          "14.0.0"
+        ]
+      }
+    },
+    "CG-Nik.CustomSkillsAPI": {
+      "5": {
+        "name": "CustomSkillsAPI",
+        "author": "CG-Nik",
+        "description": "An API mod for A Township Tale that allows mods to add custom skills.",
+        "parity_required": true,
+        "targets": [
+          "client_windows",
+          "server"
+        ],
+        "changelog": "CHANGES\n- Added methods: FixProfessionSkillInspectorValues, AddProfessionSkill, and AddProgressionSlot\n\nMOD DEVELOPER NEEDED CHANGES\n- Technically none, but I suggest using these new methods",
+        "versions": [
+          "5.0.0"
         ]
       }
     },
@@ -89,6 +147,20 @@
         "versions": [
           "6.0.0"
         ]
+      },
+      "7": {
+        "name": "MetalHandleMoulds",
+        "author": "CG-Nik",
+        "description": "Adds moulds for the seven metal handles, found as loot or made as temporary moulds at the Standard Mould Press.",
+        "parity_required": true,
+        "targets": [
+          "client_windows",
+          "server"
+        ],
+        "changelog": "- Literally no changes, just had to rebuild for CustomRecipesAPI v11",
+        "versions": [
+          "7.0.0"
+        ]
       }
     },
     "ChatonIsHere.Canary": {
@@ -133,6 +205,151 @@
         ]
       }
     },
+    "ChatonIsHere.Grippy": {
+      "26": {
+        "name": "Grippy",
+        "author": "ChatonIsHere",
+        "description": "Sliding grip for A Township Tale: hold a button and what you hold slides along its handle (client-only MelonLoader mod)",
+        "icons": [
+          {
+            "size": 128,
+            "url": "https://raw.githubusercontent.com/ChatonIsHere/Grippy/dde9dc46f1dd611d0b715032c1f8a6256ecf286a/assets/badge-128.png"
+          },
+          {
+            "size": 256,
+            "url": "https://raw.githubusercontent.com/ChatonIsHere/Grippy/dde9dc46f1dd611d0b715032c1f8a6256ecf286a/assets/badge-256.png"
+          },
+          {
+            "size": 512,
+            "url": "https://raw.githubusercontent.com/ChatonIsHere/Grippy/dde9dc46f1dd611d0b715032c1f8a6256ecf286a/assets/badge-512.png"
+          }
+        ],
+        "parity_required": true,
+        "targets": [
+          "client_windows",
+          "server"
+        ],
+        "versions": [
+          "26.12.1"
+        ]
+      }
+    },
+    "ChatonIsHere.Heimdall": {
+      "26": {
+        "name": "Heimdall",
+        "author": "ChatonIsHere",
+        "description": "A voice assistant for A Township Tale server admins: say \"Heimdall\" and what you want, and it does it and answers out loud.",
+        "icons": [
+          {
+            "size": 128,
+            "url": "https://raw.githubusercontent.com/ChatonIsHere/Heimdall/50bf52744e430fd5f64a86f804a46f480d313195/assets/badge-128.png"
+          },
+          {
+            "size": 256,
+            "url": "https://raw.githubusercontent.com/ChatonIsHere/Heimdall/50bf52744e430fd5f64a86f804a46f480d313195/assets/badge-256.png"
+          },
+          {
+            "size": 512,
+            "url": "https://raw.githubusercontent.com/ChatonIsHere/Heimdall/50bf52744e430fd5f64a86f804a46f480d313195/assets/badge-512.png"
+          }
+        ],
+        "parity_required": true,
+        "targets": [
+          "client_windows",
+          "server"
+        ],
+        "versions": [
+          "26.12.2"
+        ]
+      }
+    },
+    "ChatonIsHere.Mjolnir": {
+      "26": {
+        "name": "Mjolnir",
+        "author": "ChatonIsHere",
+        "description": "Bind a hammer to yourself through the Forging skills, throw it and call it back to your hand. With the Thor skill it carries lightning.",
+        "icons": [
+          {
+            "size": 128,
+            "url": "https://raw.githubusercontent.com/ChatonIsHere/Mjolnir/22d35568694de1589dc31409b950c8f5abc4ec1c/assets/badge-128.png"
+          },
+          {
+            "size": 256,
+            "url": "https://raw.githubusercontent.com/ChatonIsHere/Mjolnir/22d35568694de1589dc31409b950c8f5abc4ec1c/assets/badge-256.png"
+          },
+          {
+            "size": 512,
+            "url": "https://raw.githubusercontent.com/ChatonIsHere/Mjolnir/22d35568694de1589dc31409b950c8f5abc4ec1c/assets/badge-512.png"
+          }
+        ],
+        "parity_required": true,
+        "targets": [
+          "client_windows",
+          "server"
+        ],
+        "versions": [
+          "26.12.1"
+        ]
+      }
+    },
+    "ChatonIsHere.Reel": {
+      "26": {
+        "name": "Reel",
+        "author": "ChatonIsHere",
+        "description": "Film and photograph A Township Tale from cameras of your own: placed, circling you, following another player, or set by a console command.",
+        "icons": [
+          {
+            "size": 128,
+            "url": "https://raw.githubusercontent.com/ChatonIsHere/Reel/7defed4f30f308f41ff2f82f46df02888c7cafda/assets/badge-128.png"
+          },
+          {
+            "size": 256,
+            "url": "https://raw.githubusercontent.com/ChatonIsHere/Reel/7defed4f30f308f41ff2f82f46df02888c7cafda/assets/badge-256.png"
+          },
+          {
+            "size": 512,
+            "url": "https://raw.githubusercontent.com/ChatonIsHere/Reel/7defed4f30f308f41ff2f82f46df02888c7cafda/assets/badge-512.png"
+          }
+        ],
+        "parity_required": false,
+        "targets": [
+          "client_windows",
+          "server"
+        ],
+        "versions": [
+          "26.12.1"
+        ]
+      }
+    },
+    "ChatonIsHere.Runeworks": {
+      "26": {
+        "name": "Runeworks",
+        "author": "ChatonIsHere",
+        "description": "Effects for A Township Tale mods: rune circles, the Bifrost, lightning, bursts and burn marks (MelonLoader)",
+        "icons": [
+          {
+            "size": 128,
+            "url": "https://raw.githubusercontent.com/ChatonIsHere/Runeworks/fc1d7b3b5157d50e456d7e0c2cbea8f033c5fb95/assets/badge-128.png"
+          },
+          {
+            "size": 256,
+            "url": "https://raw.githubusercontent.com/ChatonIsHere/Runeworks/fc1d7b3b5157d50e456d7e0c2cbea8f033c5fb95/assets/badge-256.png"
+          },
+          {
+            "size": 512,
+            "url": "https://raw.githubusercontent.com/ChatonIsHere/Runeworks/fc1d7b3b5157d50e456d7e0c2cbea8f033c5fb95/assets/badge-512.png"
+          }
+        ],
+        "parity_required": true,
+        "targets": [
+          "client_windows",
+          "server"
+        ],
+        "versions": [
+          "26.12.1"
+        ]
+      }
+    },
     "ChatonIsHere.Steady": {
       "26": {
         "name": "Steady",
@@ -163,23 +380,8 @@
           "26.11.4",
           "26.11.5",
           "26.11.6",
-          "26.11.7"
-        ]
-      }
-    },
-    "ChatonIsHere.TavernEssentials": {
-      "0": {
-        "name": "TavernEssentials (mod manager test)",
-        "author": "ChatonIsHere",
-        "description": "Test build of TavernEssentials for the mod manager: board joins send your mods, so servers that require mods let you in, and a join refused for missing mods says why. Use it instead of TavernEssentials, not beside it.",
-        "parity_required": false,
-        "targets": [
-          "client_windows",
-          "server"
-        ],
-        "versions": [
-          "0.14.1",
-          "0.14.2"
+          "26.11.7",
+          "26.11.8"
         ]
       }
     },
@@ -192,8 +394,10 @@
         "targets": [
           "server"
         ],
+        "changelog": "## Random respawn timer\n\n`respawn_minutes` now takes a range:\n\n```\nrespawn_minutes = 10-60\n```\n\nEach level waits a random time in that range before every respawn, so ore and crystals don't come back on a fixed beat. A single number still gives a fixed timer, and `10` is still the game's own timer, which the mod leaves alone.\n\n## Choose how much comes back each time\n\nNew setting `respawn_amount` sets how many nodes each level gets back per respawn:\n\n```\nrespawn_amount = 3      # exactly 3 each time\nrespawn_amount = 2-5    # a random number from 2 to 5 each time\n```\n\n- The default `0` keeps the game's own amount: up to 7 while a level is mostly empty, fewer as it fills up.\n- Ore and crystals count separately, so `3` means 3 ore nodes and 3 crystals on each respawn.\n- A level never goes over its own limit.\n\nBoth settings take effect with `orefix reload`, with no restart needed. The server log's ready line and `orefix reload` show what's in use, for example `respawn every 10-60 min, 3 nodes each time`.\n\nWhen a level loads after nobody's been there for a while, the game catches up on the respawns it missed. With a range, the catch-up uses the middle of the range.\n\n## Updating\n\n1. Stop the server.\n2. Replace `CheetosOreSpawnFix.dll` in the `Mods` folder with the one attached here.\n3. Start the server. You should see `[CheetosOreSpawnFix] 1.1.5 ready` in the log.\n\nYour config file is kept. With neither setting in it, the server respawns exactly like the normal game.",
         "versions": [
-          "1.1.3"
+          "1.1.3",
+          "1.1.5"
         ]
       }
     },
@@ -207,8 +411,10 @@
           "client_windows",
           "server"
         ],
+        "changelog": "tiny patch, set priority to -90",
         "versions": [
-          "1.4.0"
+          "1.4.0",
+          "1.5.1"
         ]
       }
     },
@@ -269,7 +475,8 @@
           "server"
         ],
         "versions": [
-          "0.2.1"
+          "0.2.1",
+          "0.3.0"
         ]
       }
     },
@@ -320,6 +527,10 @@
     }
   },
   "replaced": {
+    "ChatonIsHere.TavernEssentials": {
+      "by": "ModdingTavern.TavernEssentials",
+      "note": "That was a test build for the mod manager. Use the Modding Tavern's TavernEssentials."
+    },
     "Nyx12012.TavernEssentials": {
       "by": "ModdingTavern.TavernEssentials",
       "note": "Moved to the Modding Tavern organisation. Same mod."

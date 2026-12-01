@@ -1,0 +1,44 @@
+{
+  "manifest_version": 2,
+  "id": "ChatonIsHere.Reel",
+  "name": "Reel",
+  "version": "26.12.1",
+  "author": "ChatonIsHere",
+  "description": "Film and photograph A Township Tale from cameras of your own: placed, circling you, following another player, or set by a console command.",
+  "icons": [
+    {
+      "size": 128,
+      "url": "https://raw.githubusercontent.com/ChatonIsHere/Reel/7defed4f30f308f41ff2f82f46df02888c7cafda/assets/badge-128.png"
+    },
+    {
+      "size": 256,
+      "url": "https://raw.githubusercontent.com/ChatonIsHere/Reel/7defed4f30f308f41ff2f82f46df02888c7cafda/assets/badge-256.png"
+    },
+    {
+      "size": 512,
+      "url": "https://raw.githubusercontent.com/ChatonIsHere/Reel/7defed4f30f308f41ff2f82f46df02888c7cafda/assets/badge-512.png"
+    }
+  ],
+  "parity_required": false,
+  "dependencies": {},
+  "artifacts": [
+    {
+      "targets": [
+        "client_windows"
+      ],
+      "download_url": "https://github.com/ChatonIsHere/Reel/releases/download/v26.12.1/Reel.Client.dll",
+      "sha256": "b344fde6c2b3dccda32c0b77357e180a6a6ced6ba89672461195c9fc36913eaa",
+      "package": "dll",
+      "library_dependencies": []
+    },
+    {
+      "targets": [
+        "server"
+      ],
+      "download_url": "https://github.com/ChatonIsHere/Reel/releases/download/v26.12.1/Reel.Server.dll",
+      "sha256": "116bff7a9f2bf4552b95a4ac907ccc3f4e0e955a92ddab3bc317e02cab2e0a72",
+      "package": "dll",
+      "library_dependencies": []
+    }
+  ]
+}
