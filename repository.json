@@ -263,6 +263,34 @@
         ]
       }
     },
+    "ChatonIsHere.Lens": {
+      "26": {
+        "name": "Lens",
+        "author": "ChatonIsHere",
+        "description": "Graphics settings for playing A Township Tale on PC VR at a higher frame rate (MelonLoader). Started as a fork of CircuitLord's FastTale.",
+        "icons": [
+          {
+            "size": 128,
+            "url": "https://raw.githubusercontent.com/ChatonIsHere/Lens/7374d2a1fc8eab28d37d238f9e463f5408200819/assets/badge-128.png"
+          },
+          {
+            "size": 256,
+            "url": "https://raw.githubusercontent.com/ChatonIsHere/Lens/7374d2a1fc8eab28d37d238f9e463f5408200819/assets/badge-256.png"
+          },
+          {
+            "size": 512,
+            "url": "https://raw.githubusercontent.com/ChatonIsHere/Lens/7374d2a1fc8eab28d37d238f9e463f5408200819/assets/badge-512.png"
+          }
+        ],
+        "parity_required": false,
+        "targets": [
+          "client_windows"
+        ],
+        "versions": [
+          "26.12.1"
+        ]
+      }
+    },
     "ChatonIsHere.Mjolnir": {
       "26": {
         "name": "Mjolnir",
