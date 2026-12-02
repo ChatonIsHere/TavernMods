@@ -6,6 +6,8 @@ The contract for a TavernLauncher mod source: the files it serves, and what the 
 
 A source is one base URL, the raw-content root a user pastes into **Add source**, e.g. `https://raw.githubusercontent.com/<user>/<repo>/<branch>`.
 
+**Official sources.** Installers always use two sources of the Modding Tavern's own, highest priority first: `https://mods.townshiptale.dev`, then this repo (`https://raw.githubusercontent.com/ModdingTavern/TavernMods/main`). They can't be removed, and come before any source a user adds. Where two sources list the same mod and major, an official source beats any other and the site beats this repo, whatever the versions; between other sources the higher version wins, and on a tie the first source. A manifest is fetched from the source whose listing was used, then from the others in order.
+
 | Path under the base | Content |
 | --- | --- |
 | `repository.json` | The index. Required. The only file read while browsing; holds no install data. |
@@ -275,7 +277,7 @@ A folder with neither file isn't reported. Folders starting with `.` or `~` are 
 
 A source can retire a mod in favour of another, for example when it moves to a new owner, by listing it under `replaced` in `repository.json`. The old mod leaves `mods`, but its manifests stay, so a server still running it can be joined.
 
-- **Whose word counts.** An installed mod is replaced only by an entry from the source its record's `source_repo` names. An id named without a source (a dependency, a pin, a modlist entry) uses the default source's entry, else the first configured source's, and only when no source lists that id and some source lists its replacement.
+- **Whose word counts.** An installed mod is replaced only by an entry from the source its record's `source_repo` names, where the two official sources count as one (the site's entry first), so the site can retire a mod installed from this repo. An id named without a source (a dependency, a pin, a modlist entry) uses the official sources' entry (the site's, else this repo's), else the first configured source's, and only when no source lists that id and some source lists its replacement.
 - **Launcher, installed mods.** The Mod Manager marks a replaced mod and offers to switch. Switching installs the replacement and its dependencies, then uninstalls the old mod once the replacement is installed and enabled for every target the old one is. Installing the replacement any other way from the Mod Manager or Get Mods does the same. Nothing switches on its own.
 - **Dependencies** on a replaced id resolve to the replacement, at its newest major's highest version, and an installed replacement meets them.
 - **Pins and modlists.** An entry for a replaced id means the replacement at its latest; an exact version is dropped. Importing a modlist disables the old mod, as it does anything else the list leaves out.
@@ -299,7 +301,7 @@ A pair of mods that don't work together, listed under `incompatible` in `reposit
 A release pulled after publishing, because it is harmful (malware, corrupted saves) or badly broken, listed under `withdrawn` in `repository.json` with a reason. Its manifest stays, so a record or a server still on it can be named, but it leaves `versions` and the `latest*.json` pointers, so nothing resolves to it.
 
 - **Where they come from.** This repo keeps them in `withdrawn.json`, `{id: {version: reason}}`. Maintainers only; to ask for one, open an issue.
-- **Whose word counts.** As for replaced mods: an installed record's own `source_repo`, else the default source, else the first configured source listing it.
+- **Whose word counts.** As for replaced mods: an installed record's own `source_repo`, else the official sources (the site, else this repo), else the first configured source listing it.
 - **Launcher, installed mods.** The Mod Manager marks a withdrawn version with its reason, and offers the highest version that isn't withdrawn (in its major, else any), or to disable it if there's none. Nothing changes on its own.
 - **Pins and modlists.** An entry for an exact withdrawn version means that major's latest, else the mod's latest; the launcher says so.
 - **Joining.** A join to a server running a withdrawn version of a mod the player would need is refused, with the reason, so no player installs it. The host needs to update it.
