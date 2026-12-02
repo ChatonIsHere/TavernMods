@@ -301,7 +301,7 @@ A release pulled after publishing, because it is harmful (malware, corrupted sav
 - **Where they come from.** This repo keeps them in `withdrawn.json`, `{id: {version: reason}}`. Maintainers only; to ask for one, open an issue.
 - **Whose word counts.** As for replaced mods: an installed record's own `source_repo`, else the default source, else the first configured source listing it.
 - **Launcher, installed mods.** The Mod Manager marks a withdrawn version with its reason, and offers the highest version that isn't withdrawn (in its major, else any), or to disable it if there's none. Nothing changes on its own.
-- **Pins and modlists.** An entry for an exact withdrawn version means the mod at its latest; the launcher says so.
+- **Pins and modlists.** An entry for an exact withdrawn version means that major's latest, else the mod's latest; the launcher says so.
 - **Joining.** A join to a server running a withdrawn version of a mod the player would need is refused, with the reason, so no player installs it. The host needs to update it.
 - **Headless servers.** TavernLib's reconcile reads a modlist entry for an exact withdrawn version as that major's latest, else the mod's latest, and logs why. An entry for the mod at its latest never resolves to one.
 
