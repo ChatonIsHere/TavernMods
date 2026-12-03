@@ -1047,10 +1047,22 @@ def _vt_request(url, api_key, method="GET", data=None, content_type=None):
             time.sleep(wait)
 
 
+def _vt_detections(results):
+    """The engines that flagged a file, as "Engine: verdict (category)",
+    malicious ones first."""
+    found = [(r.get("category"), name, r.get("result"))
+             for name, r in (results or {}).items()
+             if isinstance(r, dict) and r.get("category") in ("malicious", "suspicious")]
+    found.sort(key=lambda f: (f[0] != "malicious", f[1].lower()))
+    return [f"{name}: {verdict} ({category})" if verdict else f"{name} ({category})"
+            for category, name, verdict in found]
+
+
 def vt_lookup(sha256, api_key):
-    """last_analysis_stats for a known hash, or None."""
+    """last_analysis_stats for a known hash, plus "detections", or None."""
     try:
-        return _vt_request(f"{_VT_BASE}/files/{sha256}", api_key)["data"]["attributes"]["last_analysis_stats"]
+        attrs = _vt_request(f"{_VT_BASE}/files/{sha256}", api_key)["data"]["attributes"]
+        return {**attrs["last_analysis_stats"], "detections": _vt_detections(attrs.get("last_analysis_results"))}
     except urllib.error.HTTPError as e:
         if e.code == 404:
             return None
@@ -1082,7 +1094,7 @@ def vt_wait(analysis_id, api_key, timeout=600):
     while time.time() < deadline:
         attrs = _vt_request(f"{_VT_BASE}/analyses/{analysis_id}", api_key)["data"]["attributes"]
         if attrs.get("status") == "completed":
-            return attrs["stats"]
+            return {**attrs["stats"], "detections": _vt_detections(attrs.get("results"))}
         time.sleep(15)
     raise ValidationError("VirusTotal analysis did not complete in time")
 
@@ -1102,6 +1114,7 @@ def _vt_scan_path(path, sha, api_key, vt_max_malicious, label, errs, warns, seen
     scans each distinct file once; a flagged file still fails every label it
     appears under."""
     seen = {} if seen is None else seen
+    first = None
     if sha in seen:
         first, stats = seen[sha]
         if stats is None:
@@ -1126,6 +1139,10 @@ def _vt_scan_path(path, sha, api_key, vt_max_malicious, label, errs, warns, seen
                f"harmless={stats.get('harmless', 0)} undetected={stats.get('undetected', 0)}")
     warns.append(f"{label}: VirusTotal "
                  f"{'flagged this file' if (mal or sus) else 'clean'}: {summary}")
+    if (mal or sus) and first is None:
+        # What each engine said, and the full report, so a reviewer can judge a detection.
+        warns.extend(f"{label}: flagged by {d}" for d in stats.get("detections") or [])
+        warns.append(f"{label}: VirusTotal report https://www.virustotal.com/gui/file/{sha}")
     if vt_max_malicious is not None and mal > vt_max_malicious:
         errs.append(f"{label}: VirusTotal malicious={mal} exceeds "
                     f"--vt-max-malicious={vt_max_malicious}")
