@@ -291,35 +291,6 @@
         ]
       }
     },
-    "ChatonIsHere.Mjolnir": {
-      "26": {
-        "name": "Mjolnir",
-        "author": "ChatonIsHere",
-        "description": "Bind a hammer to yourself through the Forging skills, throw it and call it back to your hand. With the Thor skill it carries lightning.",
-        "icons": [
-          {
-            "size": 128,
-            "url": "https://raw.githubusercontent.com/ChatonIsHere/Mjolnir/22d35568694de1589dc31409b950c8f5abc4ec1c/assets/badge-128.png"
-          },
-          {
-            "size": 256,
-            "url": "https://raw.githubusercontent.com/ChatonIsHere/Mjolnir/22d35568694de1589dc31409b950c8f5abc4ec1c/assets/badge-256.png"
-          },
-          {
-            "size": 512,
-            "url": "https://raw.githubusercontent.com/ChatonIsHere/Mjolnir/22d35568694de1589dc31409b950c8f5abc4ec1c/assets/badge-512.png"
-          }
-        ],
-        "parity_required": true,
-        "targets": [
-          "client_windows",
-          "server"
-        ],
-        "versions": [
-          "26.12.1"
-        ]
-      }
-    },
     "ChatonIsHere.Reel": {
       "26": {
         "name": "Reel",
@@ -587,6 +558,10 @@
     }
   },
   "replaced": {
+    "ChatonIsHere.Mjolnir": {
+      "by": "ChatonIsHere.Runeforged",
+      "note": "Renamed: Mjolnir grew into Runeforged, with Mjolnir as one of its legendaries. Bindings don't carry over."
+    },
     "Nyx12012.TavernEssentials": {
       "by": "ModdingTavern.TavernEssentials",
       "note": "Moved to the Modding Tavern organisation. Same mod."
