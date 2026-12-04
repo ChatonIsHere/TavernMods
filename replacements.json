@@ -2,5 +2,9 @@
   "Nyx12012.TavernEssentials": {
     "by": "ModdingTavern.TavernEssentials",
     "note": "Moved to the Modding Tavern organisation. Same mod."
+  },
+  "ChatonIsHere.Mjolnir": {
+    "by": "ChatonIsHere.Runeforged",
+    "note": "Renamed: Mjolnir grew into Runeforged, with Mjolnir as one of its legendaries. Bindings don't carry over."
   }
 }
