@@ -2,21 +2,22 @@
   "manifest_version": 2,
   "id": "ChatonIsHere.Runeworks",
   "name": "Runeworks",
-  "version": "26.12.1",
+  "version": "26.12.2",
   "author": "ChatonIsHere",
-  "description": "Effects for A Township Tale mods: rune circles, the Bifrost, lightning, bursts and burn marks (MelonLoader)",
+  "description": "Effects for A Township Tale mods: rune circles, the Bifrost, lightning, bursts, burn marks, rune rows on items, beacons and attunement rituals (MelonLoader)",
+  "changelog": "New effects: rune rows on items, item auras, trails, see-through marks, arcs, beacons, earth cracks, tethers and a dimming sky; attunement rituals and forging flashes.",
   "icons": [
     {
       "size": 128,
-      "url": "https://raw.githubusercontent.com/ChatonIsHere/Runeworks/fc1d7b3b5157d50e456d7e0c2cbea8f033c5fb95/assets/badge-128.png"
+      "url": "https://raw.githubusercontent.com/ChatonIsHere/Runeworks/103ff0b7b7dfc6386d3fe14c2dc05fe2799a82fa/assets/badge-128.png"
     },
     {
       "size": 256,
-      "url": "https://raw.githubusercontent.com/ChatonIsHere/Runeworks/fc1d7b3b5157d50e456d7e0c2cbea8f033c5fb95/assets/badge-256.png"
+      "url": "https://raw.githubusercontent.com/ChatonIsHere/Runeworks/103ff0b7b7dfc6386d3fe14c2dc05fe2799a82fa/assets/badge-256.png"
     },
     {
       "size": 512,
-      "url": "https://raw.githubusercontent.com/ChatonIsHere/Runeworks/fc1d7b3b5157d50e456d7e0c2cbea8f033c5fb95/assets/badge-512.png"
+      "url": "https://raw.githubusercontent.com/ChatonIsHere/Runeworks/103ff0b7b7dfc6386d3fe14c2dc05fe2799a82fa/assets/badge-512.png"
     }
   ],
   "parity_required": true,
@@ -26,8 +27,8 @@
       "targets": [
         "client_windows"
       ],
-      "download_url": "https://github.com/ChatonIsHere/Runeworks/releases/download/v26.12.1/Runeworks.Client.dll",
-      "sha256": "f1b8701c78c4dfaecbe7e3d8387a8b85abc3e7f186b14ab8a7b6fc14d0157a57",
+      "download_url": "https://github.com/ChatonIsHere/Runeworks/releases/download/v26.12.2/Runeworks.Client.dll",
+      "sha256": "93f08bd698eb34950eabf98ce65650e79f980868cd6ba35e167ba8d43bc424c0",
       "package": "dll",
       "library_dependencies": []
     },
@@ -35,8 +36,8 @@
       "targets": [
         "server"
       ],
-      "download_url": "https://github.com/ChatonIsHere/Runeworks/releases/download/v26.12.1/Runeworks.Server.dll",
-      "sha256": "2943e3b795fc9c977e775d05004a84a86836211d25349984e78eb814b4a3e3f1",
+      "download_url": "https://github.com/ChatonIsHere/Runeworks/releases/download/v26.12.2/Runeworks.Server.dll",
+      "sha256": "b56b71401beb2ddcf76a8d92233c77830c1744fca8eff27c6828fbb344e652e2",
       "package": "dll",
       "library_dependencies": []
     }

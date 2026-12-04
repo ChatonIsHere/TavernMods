@@ -349,23 +349,23 @@
         ]
       }
     },
-    "ChatonIsHere.Runeworks": {
+    "ChatonIsHere.Runeforged": {
       "26": {
-        "name": "Runeworks",
+        "name": "Runeforged",
         "author": "ChatonIsHere",
-        "description": "Effects for A Township Tale mods: rune circles, the Bifrost, lightning, bursts and burn marks (MelonLoader)",
+        "description": "Enchant your weapons and attune them to yourself at the shrines, then throw them, call them back and learn what each class can do. Smiths can forge six legendaries, among them Mjolnir.",
         "icons": [
           {
             "size": 128,
-            "url": "https://raw.githubusercontent.com/ChatonIsHere/Runeworks/fc1d7b3b5157d50e456d7e0c2cbea8f033c5fb95/assets/badge-128.png"
+            "url": "https://raw.githubusercontent.com/ChatonIsHere/Runeforged/4e9a25a9ebc28a96a28cb1dd43b9f26500ff6630/assets/badge-128.png"
           },
           {
             "size": 256,
-            "url": "https://raw.githubusercontent.com/ChatonIsHere/Runeworks/fc1d7b3b5157d50e456d7e0c2cbea8f033c5fb95/assets/badge-256.png"
+            "url": "https://raw.githubusercontent.com/ChatonIsHere/Runeforged/4e9a25a9ebc28a96a28cb1dd43b9f26500ff6630/assets/badge-256.png"
           },
           {
             "size": 512,
-            "url": "https://raw.githubusercontent.com/ChatonIsHere/Runeworks/fc1d7b3b5157d50e456d7e0c2cbea8f033c5fb95/assets/badge-512.png"
+            "url": "https://raw.githubusercontent.com/ChatonIsHere/Runeforged/4e9a25a9ebc28a96a28cb1dd43b9f26500ff6630/assets/badge-512.png"
           }
         ],
         "parity_required": true,
@@ -373,8 +373,40 @@
           "client_windows",
           "server"
         ],
+        "changelog": "Mjolnir is now Runeforged: enchanted hammers, spears, swords, axes, bows and picks, attuned at the shrines, with a skill tree at each, real practices, runes, and six legendaries (Mjolnir, Stormbreaker, Gungnir, Hofund, Ullr's Bow, Brokkr's Pick).",
         "versions": [
-          "26.12.1"
+          "26.12.14"
+        ]
+      }
+    },
+    "ChatonIsHere.Runeworks": {
+      "26": {
+        "name": "Runeworks",
+        "author": "ChatonIsHere",
+        "description": "Effects for A Township Tale mods: rune circles, the Bifrost, lightning, bursts, burn marks, rune rows on items, beacons and attunement rituals (MelonLoader)",
+        "icons": [
+          {
+            "size": 128,
+            "url": "https://raw.githubusercontent.com/ChatonIsHere/Runeworks/103ff0b7b7dfc6386d3fe14c2dc05fe2799a82fa/assets/badge-128.png"
+          },
+          {
+            "size": 256,
+            "url": "https://raw.githubusercontent.com/ChatonIsHere/Runeworks/103ff0b7b7dfc6386d3fe14c2dc05fe2799a82fa/assets/badge-256.png"
+          },
+          {
+            "size": 512,
+            "url": "https://raw.githubusercontent.com/ChatonIsHere/Runeworks/103ff0b7b7dfc6386d3fe14c2dc05fe2799a82fa/assets/badge-512.png"
+          }
+        ],
+        "parity_required": true,
+        "targets": [
+          "client_windows",
+          "server"
+        ],
+        "changelog": "New effects: rune rows on items, item auras, trails, see-through marks, arcs, beacons, earth cracks, tethers and a dimming sky; attunement rituals and forging flashes.",
+        "versions": [
+          "26.12.1",
+          "26.12.2"
         ]
       }
     },

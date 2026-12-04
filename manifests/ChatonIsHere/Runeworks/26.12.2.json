@@ -5,6 +5,7 @@
   "version": "26.12.2",
   "author": "ChatonIsHere",
   "description": "Effects for A Township Tale mods: rune circles, the Bifrost, lightning, bursts, burn marks, rune rows on items, beacons and attunement rituals (MelonLoader)",
+  "changelog": "New effects: rune rows on items, item auras, trails, see-through marks, arcs, beacons, earth cracks, tethers and a dimming sky; attunement rituals and forging flashes.",
   "icons": [
     {
       "size": 128,
@@ -28,6 +29,7 @@
       ],
       "download_url": "https://github.com/ChatonIsHere/Runeworks/releases/download/v26.12.2/Runeworks.Client.dll",
       "sha256": "93f08bd698eb34950eabf98ce65650e79f980868cd6ba35e167ba8d43bc424c0",
+      "package": "dll",
       "library_dependencies": []
     },
     {
@@ -36,8 +38,8 @@
       ],
       "download_url": "https://github.com/ChatonIsHere/Runeworks/releases/download/v26.12.2/Runeworks.Server.dll",
       "sha256": "b56b71401beb2ddcf76a8d92233c77830c1744fca8eff27c6828fbb344e652e2",
+      "package": "dll",
       "library_dependencies": []
     }
-  ],
-  "changelog": "New effects: rune rows on items, item auras, trails, see-through marks, arcs, beacons, earth cracks, tethers and a dimming sky; attunement rituals and forging flashes."
+  ]
 }

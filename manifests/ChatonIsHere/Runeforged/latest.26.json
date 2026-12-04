@@ -1,0 +1,48 @@
+{
+  "manifest_version": 2,
+  "id": "ChatonIsHere.Runeforged",
+  "name": "Runeforged",
+  "version": "26.12.14",
+  "author": "ChatonIsHere",
+  "description": "Enchant your weapons and attune them to yourself at the shrines, then throw them, call them back and learn what each class can do. Smiths can forge six legendaries, among them Mjolnir.",
+  "changelog": "Mjolnir is now Runeforged: enchanted hammers, spears, swords, axes, bows and picks, attuned at the shrines, with a skill tree at each, real practices, runes, and six legendaries (Mjolnir, Stormbreaker, Gungnir, Hofund, Ullr's Bow, Brokkr's Pick).",
+  "icons": [
+    {
+      "size": 128,
+      "url": "https://raw.githubusercontent.com/ChatonIsHere/Runeforged/4e9a25a9ebc28a96a28cb1dd43b9f26500ff6630/assets/badge-128.png"
+    },
+    {
+      "size": 256,
+      "url": "https://raw.githubusercontent.com/ChatonIsHere/Runeforged/4e9a25a9ebc28a96a28cb1dd43b9f26500ff6630/assets/badge-256.png"
+    },
+    {
+      "size": 512,
+      "url": "https://raw.githubusercontent.com/ChatonIsHere/Runeforged/4e9a25a9ebc28a96a28cb1dd43b9f26500ff6630/assets/badge-512.png"
+    }
+  ],
+  "parity_required": true,
+  "dependencies": {
+    "CG-Nik.CustomSkillsAPI": "5.0.0",
+    "ChatonIsHere.Runeworks": "26.12.2"
+  },
+  "artifacts": [
+    {
+      "targets": [
+        "client_windows"
+      ],
+      "download_url": "https://github.com/ChatonIsHere/Runeforged/releases/download/v26.12.14/Runeforged.Client.dll",
+      "sha256": "31a34596e4c34d2403b9a76aefb98a3b593e23bceee68d1c4a0f0212478a5298",
+      "package": "dll",
+      "library_dependencies": []
+    },
+    {
+      "targets": [
+        "server"
+      ],
+      "download_url": "https://github.com/ChatonIsHere/Runeforged/releases/download/v26.12.14/Runeforged.Server.dll",
+      "sha256": "ee547d9411f9f1866a0dffe23887dc9f1d43ec329954c0e84cd5db5b815385f4",
+      "package": "dll",
+      "library_dependencies": []
+    }
+  ]
+}
