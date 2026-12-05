@@ -5,7 +5,8 @@ name: Publish index
 # commit the result.
 #
 # main is protected, so the push uses a token from a GitHub App on the ruleset
-# bypass list. Its client id and private key live as PUBLISH_APP_CLIENT_ID and
+# bypass list. The same app (tavernmods-publisher) copies releases published on
+# mods.townshiptale.dev into submissions/, which this then ingests. Its client id and private key live as PUBLISH_APP_CLIENT_ID and
 # PUBLISH_APP_PRIVATE_KEY in the "publish" environment, limited to main, so a
 # workflow on any other branch can't read them.
 
@@ -31,8 +32,9 @@ concurrency:
 
 jobs:
   build:
-    # The app's own commit (unlike GITHUB_TOKEN's) triggers this workflow again.
-    if: github.event_name != 'push' || github.actor != 'tavernmods-publisher[bot]'
+    # The app's own commits (unlike GITHUB_TOKEN's) trigger this workflow again: skip its index rebuilds. Its
+    # other commits, releases copied from mods.townshiptale.dev into submissions/, still need building.
+    if: github.event_name != 'push' || github.actor != 'tavernmods-publisher[bot]' || !startsWith(github.event.head_commit.message, 'chore(index)')
     runs-on: ubuntu-latest
     environment: publish
     steps:
